@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/atins/static/css/main.87876fac.css",
+    "main.js": "/atins/static/js/main.93cbfb41.js",
+    "static/js/453.6a668747.chunk.js": "/atins/static/js/453.6a668747.chunk.js",
+    "index.html": "/atins/index.html",
+    "main.87876fac.css.map": "/atins/static/css/main.87876fac.css.map",
+    "main.93cbfb41.js.map": "/atins/static/js/main.93cbfb41.js.map",
+    "453.6a668747.chunk.js.map": "/atins/static/js/453.6a668747.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.87876fac.css",
+    "static/js/main.93cbfb41.js"
+  ]
+}
